@@ -1,0 +1,152 @@
+# ─── Project-specific exclusions ────────────────────────────────────────────
+
+# Original prototype — kept locally as visual reference, not part of this repo
+Easy Rent Manager/
+
+# Business requirements document — kept locally, not committed
+Riseup_Rental_Manager_Project_Requirements.md
+
+# ─── Next.js ─────────────────────────────────────────────────────────────────
+
+.next/
+out/
+.vercel/
+next-env.d.ts
+
+# ─── Node / pnpm ─────────────────────────────────────────────────────────────
+
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+
+# ─── Environment variables ────────────────────────────────────────────────────
+# Never commit real secrets — only .env.example is committed
+
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.staging
+
+# ─── Build outputs ───────────────────────────────────────────────────────────
+
+dist/
+build/
+.turbo/
+
+# ─── File uploads (local storage) ────────────────────────────────────────────
+
+uploads/
+
+# ─── Prisma ──────────────────────────────────────────────────────────────────
+
+# Local SQLite dev databases (if ever used)
+prisma/*.db
+prisma/*.db-journal
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ─── Testing ─────────────────────────────────────────────────────────────────
+
+coverage/
+.nyc_output/
+playwright-report/
+playwright/.cache/
+test-results/
+blob-report/
+
+# ─── TypeScript ──────────────────────────────────────────────────────────────
+
+*.tsbuildinfo
+
+# ─── OS files ────────────────────────────────────────────────────────────────
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ─── Editors ─────────────────────────────────────────────────────────────────
+
+# VS Code / Cursor — keep workspace settings if desired, exclude personal settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.cursor/
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ─── Docker ──────────────────────────────────────────────────────────────────
+
+# Ignore local Docker volumes/data (if ever stored in project dir)
+docker-data/
+postgres-data/
+
+# ─── Certificates / secrets ──────────────────────────────────────────────────
+
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+*.jks
+
+# ─── Misc ────────────────────────────────────────────────────────────────────
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Lock files from other package managers (keep pnpm-lock.yaml)
+package-lock.json
+yarn.lock
+
+# Optional: Storybook
+storybook-static/
